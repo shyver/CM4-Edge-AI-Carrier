@@ -3674,7 +3674,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "MDT275M02001"
+		(property "Footprint" "KiCad:MDT275M02001"
 			(at 192.71 17.78 0)
 			(effects
 				(font
