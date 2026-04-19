@@ -1950,6 +1950,12 @@
 		(uuid "472bded3-b077-4d6a-8d47-2eccd4442462")
 	)
 	(junction
+		(at 170.18 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50b6a0f2-be04-4858-a970-67c6f4436196")
+	)
+	(junction
 		(at 144.78 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1978,12 +1984,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "632a6851-75c3-42fb-b96e-aa030a2b6201")
-	)
-	(junction
-		(at 170.18 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "70ee0f91-a191-4f99-b60f-3428b7a787af")
 	)
 	(junction
 		(at 124.46 105.41)
@@ -2132,6 +2132,10 @@
 		(uuid "4521f91c-ca2d-423e-823c-8d7a6f92d0bc")
 	)
 	(no_connect
+		(at 102.87 113.03)
+		(uuid "4d849eef-fc87-4376-829d-d4d24398d550")
+	)
+	(no_connect
 		(at 115.57 97.79)
 		(uuid "4ff42a5c-e2eb-4c6e-ad21-76d6f4b82403")
 	)
@@ -2194,6 +2198,10 @@
 	(no_connect
 		(at 115.57 72.39)
 		(uuid "c7dc599f-fe4b-43a2-b17a-e06ff6fd9895")
+	)
+	(no_connect
+		(at 102.87 13.97)
+		(uuid "d5f1f009-5c9d-4e96-96d0-c711c7e592d1")
 	)
 	(no_connect
 		(at 90.17 29.21)
@@ -2297,16 +2305,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.2132 99.06) (xy 170.2132 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19aa02a4-b041-4304-899c-f8dc698fcaca")
-	)
-	(wire
-		(pts
 			(xy 115.57 105.41) (xy 124.46 105.41)
 		)
 		(stroke
@@ -2324,16 +2322,6 @@
 			(type default)
 		)
 		(uuid "246d8429-a860-434c-a3a5-cdbf1e1b14f4")
-	)
-	(wire
-		(pts
-			(xy 170.18 99.06) (xy 170.2132 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28c40539-dc2a-4e3f-9277-7da5c2d72b38")
 	)
 	(wire
 		(pts
@@ -2484,6 +2472,16 @@
 			(type default)
 		)
 		(uuid "4ed0cdd6-db8e-4afc-85e8-03b28159145b")
+	)
+	(wire
+		(pts
+			(xy 170.18 99.06) (xy 170.18 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53bf8218-d18e-4447-a538-d5c674dc328b")
 	)
 	(wire
 		(pts
@@ -2657,6 +2655,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 99.06) (xy 162.56 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a105201-02aa-4c0b-b7ce-2b9396504694")
+	)
+	(wire
+		(pts
 			(xy 73.66 80.01) (xy 73.66 87.63)
 		)
 		(stroke
@@ -2704,16 +2712,6 @@
 			(type default)
 		)
 		(uuid "9218f0a2-548b-4950-81b3-2bb978a80837")
-	)
-	(wire
-		(pts
-			(xy 162.56 93.98) (xy 162.56 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98b899db-8d35-4bfb-8d20-24303f9e14fa")
 	)
 	(wire
 		(pts
@@ -3208,7 +3206,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 62.23 51.1048 0)
 			(effects
 				(font
@@ -3275,7 +3273,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
 			(at 170.18 87.9348 0)
 			(effects
 				(font
@@ -3474,7 +3472,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 151.13 34.5948 0)
 			(effects
 				(font
@@ -3997,7 +3995,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.54 41.148 90)
 			(effects
 				(font
@@ -4130,7 +4128,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 144.78 129.8448 0)
 			(effects
 				(font
@@ -4197,7 +4195,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 151.13 40.9448 0)
 			(effects
 				(font
@@ -4264,7 +4262,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 170.18 93.0148 0)
 			(effects
 				(font
@@ -4331,7 +4329,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 151.13 46.0248 0)
 			(effects
 				(font
@@ -4398,7 +4396,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 144.78 124.7648 0)
 			(effects
 				(font
@@ -4531,7 +4529,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
 			(at 144.78 113.3348 0)
 			(effects
 				(font
@@ -4598,7 +4596,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 144.78 119.6848 0)
 			(effects
 				(font
@@ -4642,7 +4640,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.2132 105.41 0)
+		(at 170.18 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4651,7 +4649,7 @@
 		(fields_autoplaced yes)
 		(uuid "d185a8bc-275f-40a1-8921-610494321a58")
 		(property "Reference" "#PWR032"
-			(at 170.2132 111.76 0)
+			(at 170.18 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4660,7 +4658,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.2132 110.49 0)
+			(at 170.18 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4668,7 +4666,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.2132 105.41 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4677,7 +4675,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.2132 105.41 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4686,7 +4684,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.2132 105.41 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4731,7 +4729,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 52.07 53.6448 0)
 			(effects
 				(font
@@ -4798,7 +4796,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 170.18 98.0948 0)
 			(effects
 				(font
@@ -4865,7 +4863,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 151.13 51.1048 0)
 			(effects
 				(font
