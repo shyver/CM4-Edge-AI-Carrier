@@ -4995,12 +4995,6 @@
 		(uuid "0ad4df38-c2a7-4c89-a2c5-86b0f74424f6")
 	)
 	(junction
-		(at 35.56 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0e4a3ac9-ad3f-4ec7-b795-80608a451d60")
-	)
-	(junction
 		(at 102.87 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5095,12 +5089,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74cc7138-038d-40a7-8c88-b36521c91a12")
-	)
-	(junction
-		(at 35.56 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7680b13c-8d8a-49a8-bb25-96c4c11b89ae")
 	)
 	(junction
 		(at 100.33 50.8)
@@ -6100,13 +6088,13 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 45.72) (xy 35.56 45.72)
+			(xy 31.75 45.72) (xy 38.1 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "29e588de-92fe-4aaf-8e00-c1e15614d4ea")
+		(uuid "27d7acbc-1933-4c99-97da-148ff6296cfa")
 	)
 	(wire
 		(pts
@@ -6230,6 +6218,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 48.26) (xy 38.1 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "404c696f-4cbb-44ed-9dd3-3d4df2c0bd36")
+	)
+	(wire
+		(pts
 			(xy 232.41 39.37) (xy 251.46 39.37)
 		)
 		(stroke
@@ -6257,16 +6255,6 @@
 			(type default)
 		)
 		(uuid "46184eca-c68c-4ae1-945a-2c329a9f1203")
-	)
-	(wire
-		(pts
-			(xy 35.56 45.72) (xy 35.56 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49b2079b-79c4-447b-afdc-8059e0ee59e6")
 	)
 	(wire
 		(pts
@@ -6720,16 +6708,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 48.26) (xy 35.56 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fb2b59d-a437-48f7-ba6e-30be10787b96")
-	)
-	(wire
-		(pts
 			(xy 100.33 63.5) (xy 100.33 76.2)
 		)
 		(stroke
@@ -6777,16 +6755,6 @@
 			(type default)
 		)
 		(uuid "949226f0-2f61-461b-91e1-caef769ad4c1")
-	)
-	(wire
-		(pts
-			(xy 35.56 45.72) (xy 38.1 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "987862ae-87ba-42a2-a724-5b000a4ff6d7")
 	)
 	(wire
 		(pts
@@ -7090,16 +7058,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 48.26) (xy 38.1 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3db57a2-7cab-46e2-8374-1671557689f6")
-	)
-	(wire
-		(pts
 			(xy 38.1 50.8) (xy 35.56 50.8)
 		)
 		(stroke
@@ -7240,7 +7198,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 43.18) (xy 35.56 45.72)
+			(xy 35.56 43.18) (xy 35.56 50.8)
 		)
 		(stroke
 			(width 0)
@@ -7347,16 +7305,6 @@
 			(type default)
 		)
 		(uuid "e5a6319d-ebef-4a54-a1ee-45cfffde7e50")
-	)
-	(wire
-		(pts
-			(xy 31.75 48.26) (xy 35.56 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7615c8b-b29b-4734-a21d-6bff36f89cf1")
 	)
 	(wire
 		(pts
@@ -8089,7 +8037,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPDT_PCM12"
 			(at 110.49 182.88 0)
 			(effects
 				(font
@@ -9172,7 +9120,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 264.16 40.64 0)
 			(effects
 				(font

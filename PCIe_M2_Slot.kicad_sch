@@ -3073,6 +3073,16 @@
 		)
 		(uuid "ffc925a2-2218-4c4f-93e7-db500e143784")
 	)
+	(label "PCIe_M2_RX_P"
+		(at 67.31 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a691bd8-f1c5-4412-9c5c-ba5aaaf2ba2b")
+	)
 	(label "PEDET"
 		(at 90.17 29.21 180)
 		(effects
@@ -3082,6 +3092,16 @@
 			(justify right bottom)
 		)
 		(uuid "b3874e68-48a3-4902-9757-538384671e59")
+	)
+	(label "PCIe_M2_RX_N"
+		(at 67.2898 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1a6a70a-4c09-4998-baef-e7cafad136f7")
 	)
 	(label "WAKE"
 		(at 118.11 39.37 0)
